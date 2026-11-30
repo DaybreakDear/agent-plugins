@@ -53,6 +53,31 @@
       "agents": ["pi"],
       "license": "MIT",
       "install": {"pi": "pi install https://github.com/DaybreakDear/pi-open-tui"}
+    },
+    {
+      "id": "pi-schedule-prompt",
+      "name": "pi-schedule-prompt",
+      "description": "Cron, interval, one-shot, and idle prompt scheduler extension for Pi.",
+      "source": "https://github.com/tintinweb/pi-schedule-prompt",
+      "compatibility": "pi-only",
+      "agents": ["pi"],
+      "license": "MIT",
+      "install": {"pi": "pi install npm:pi-schedule-prompt"}
+    },
+    {
+      "id": "ponytail",
+      "name": "ponytail",
+      "description": "Lazy senior dev mode extension, hooks, and skills for AI coding agents.",
+      "source": "https://github.com/DietrichGebert/ponytail",
+      "compatibility": "multi-agent",
+      "agents": ["pi", "claude-code", "codex", "opencode"],
+      "license": "MIT",
+      "install": {
+        "pi": "pi install npm:@dietrichgebert/ponytail",
+        "claude-code": "/plugin marketplace add DietrichGebert/ponytail && /plugin install ponytail@ponytail",
+        "codex": "codex plugin marketplace add DietrichGebert/ponytail && codex plugin add ponytail@ponytail",
+        "opencode": "https://github.com/DietrichGebert/ponytail#install"
+      }
     }
   ]
 }

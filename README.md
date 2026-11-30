@@ -11,8 +11,10 @@
 | [rpiv-ask-user-question](https://github.com/juicesharp/rpiv-mono/tree/main/packages/rpiv-ask-user-question) | Pi 专用 | Pi | `pi install npm:@juicesharp/rpiv-ask-user-question` |
 | [pi-sandbox](https://github.com/carderne/pi-sandbox) | Pi 专用 | Pi | `pi install npm:pi-sandbox` |
 | [pi-open-tui](https://github.com/DaybreakDear/pi-open-tui) | Pi 专用 | Pi | `pi install https://github.com/DaybreakDear/pi-open-tui` |
+| [pi-schedule-prompt](https://github.com/tintinweb/pi-schedule-prompt) | Pi 专用 | Pi | `pi install npm:pi-schedule-prompt` |
+| [ponytail](https://github.com/DietrichGebert/ponytail) | 多 Agent | Pi、Claude Code、Codex、OpenCode 等 | `pi install npm:@dietrichgebert/ponytail` |
 
-`pi-web-access` 除 Pi 扩展外还提供 MCP server；**其他 Agent 的接入方法请参考其上游文档**，不能直接使用 Pi 的安装命令。
+`pi-web-access` 除 Pi 扩展外还提供 MCP server，`ponytail` 提供多 Agent 插件/技能入口；**其他 Agent 的接入方法请参考各自上游文档及 `plugins.json` 中的 `install` 字段**，不能直接使用 Pi 的安装命令。
 
 ## 兼容性标记
 
